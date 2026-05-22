@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Kontakt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Hem</a>
+  <a href="om.html">Om oss</a>
+  <a href="tjanster.html">Tjänster</a>
+  <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<h2>Kontakt</h2>
+<p>Email: info@matgladjeab.se</p>
+
+<button onclick="visaText()">Skicka</button>
+<p id="meddelande"></p>
+<script>
+  function visaText() {
+    document.getElementById("meddelande").innerText = "Tack! Vi hör av oss.";
+  }
+</script>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2032.7845093918888!2d13.484469476539772!3d59.36993530777036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465cb22e00afd883%3A0xf1223577b305d1c1!2sMariebergsskogen!5e0!3m2!1ssv!2sse!4v1774948484197!5m2!1ssv!2sse" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</body>
+</html>

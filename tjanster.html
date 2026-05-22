@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Tjänster</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Hem</a>
+  <a href="om.html">Om oss</a>
+  <a href="tjanster.html">Tjänster</a>
+  <a href="kontakt.html">Kontakt</a>
+</nav>
+
+<h2>Våra tjänster</h2>
+
+<ul>
+  <li>Lunchlåda - 89 kr</li>
+  <li>Catering (10 personer) - 1200 kr</li>
+  <li>Buffé (20 personer) - 2200 kr</li>
+</ul>
+<button onclick="bestall()">Beställ nu</button>
+
+<p id="svar"></p>
+
+<script>
+  function bestall() {
+    document.getElementById("svar").innerText =
+      "Tack för din beställning! Vi kontaktar dig.";
+  }
+</script>
+</body>
+</html>
